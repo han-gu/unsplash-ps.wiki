@@ -4,10 +4,7 @@
 * Follow the tutorial here to start a new extension with Sublime: https://github.com/davidderaedt/CC-Extension-Builder-for-Sublime-Text
 * In the manifest.xml file there are a few lines you should pay attention to:
     * Hostlist Version: If you’re running CC, then 15.0 will do
-    * Resources: add this inside the resources tab if you plan on using node in your project: 
- <CEFCommandLine>
-  <Parameter>--enable-nodejs</Parameter>
- </CEFCommandLine> 
+    * Resources: Copy paste 
 * From there, just start coding like it’s a regular website!
 * If you want to do remote debugging, copy my .debug file and open up localhost:8088 (or whichever port you choose) when the app is running on Photoshop to look at errors from console
 
